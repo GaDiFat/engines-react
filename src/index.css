@@ -1,0 +1,143 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Quicksand:wght@600&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--first-color); /* Dark background color */
+  color: #ffffff; /* Light text color */
+}
+.main-container {
+  margin: 10px;
+}
+.app-header {
+  background-color: var(
+    --fourth-color
+  ); /* Use third color for header background */
+  color: white; /* Use first color for header text */
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Subtle shadow for depth */
+  font-family: "Merriweather", serif;
+  font-weight: 700;
+}
+
+.app-header h1 {
+  font-size: 2rem; /* Adjust font size */
+  margin: 0; /* Remove default margin */
+  font-weight: 400; /* Lighter font weight for a minimalist look */
+  letter-spacing: 1px; /* Slight letter spacing */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+  color: var(--third-color); /* Use third color for code text */
+}
+
+.upload-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: var(--fourth-color);
+  background-color: var(
+    --second-color
+  ); /* Use fourth color for container background */
+  /*border-radius: 10px; }*/
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.custom-file-upload {
+  display: inline-block;
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: var(
+    --fourth-color
+  ); /* Use second color for button background */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-file-upload:hover {
+  background-color: var(--third-color); /* Use third color for hover effect */
+}
+
+#file-upload {
+  display: none;
+}
+
+.train-button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: var(
+    --fourth-color
+  ); /* Use second color for button background */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.train-button:hover {
+  background-color: var(--third-color); /* Use third color for hover effect */
+}
+
+.spinner-border {
+  margin: 10px 20px;
+  color: #ffffff; /* Spinner color */
+}
+
+/* Define the color palette variables */
+:root {
+  --first-color: #fbe0fc;
+  --second-color: #a6b1e1;
+  --third-color: #5e63b6;
+  --fourth-color: #27296d;
+}
+
+.react-tabs__tab {
+  color: var(--third-color);
+  border: none;
+  border-bottom: none;
+  bottom: -1px;
+  cursor: pointer;
+  display: inline-block;
+  list-style: none;
+  padding: 6px 12px;
+  margin: 4px 4px 0px 4px;
+  position: relative;
+}
+
+.react-tabs__tab--selected {
+  background: var(--second-color);
+  border-color: transparent;
+  border-radius: 6px 6px 0 0;
+  color: #000;
+}
+
+.react-tabs__tab-list {
+  border-bottom: none;
+  margin: 0px;
+  padding: 0;
+  background-color: var(--first-color);
+}
+
+.plot-container {
+  width: 100%; /* Full width of the parent container */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+}
